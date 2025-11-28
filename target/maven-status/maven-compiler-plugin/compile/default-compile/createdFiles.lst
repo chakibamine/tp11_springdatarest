@@ -1,0 +1,6 @@
+com/example/springdatarest/entity/Product.class
+com/example/springdatarest/repository/CategoryRepository.class
+com/example/springdatarest/SpringdatarestApplication.class
+com/example/springdatarest/entity/Category.class
+com/example/springdatarest/config/DataInitializer.class
+com/example/springdatarest/repository/ProductRepository.class
